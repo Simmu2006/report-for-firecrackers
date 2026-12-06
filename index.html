@@ -61,13 +61,14 @@ ul,ol{padding-left:22px;margin:0 0 14px;max-width:72ch}li{margin-bottom:6px}
 footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;font:14px var(--sans);color:var(--mute)}
 button{font:500 14px var(--sans);border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:6px 12px;cursor:pointer;margin-left:auto}
 button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:560px){body{font-size:16px}h2{font-size:26px}.lab span{font-size:9px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:2px}.row{grid-template-columns:84px 1fr 52px}th,td{padding:7px 10px}}
 @media print{nav,button,body::before{display:none}body{background:#fff;color:#000;font-size:11pt}section{break-inside:avoid-page}.tw{break-inside:avoid}}
 </style>
 </head>
 <body>
 <nav><div>
 <a href="#abstract">Abstract</a><a href="#background">Background</a><a href="#method">Method</a><a href="#results">Results</a><a href="#weather">Weather</a><a href="#health">Health</a><a href="#noise">Noise</a><a href="#law">Law</a><a href="#action">Mitigation</a><a href="#limits">Limits</a><a href="#conclusions">Conclusions</a><a href="#sources">Sources</a>
-<button onclick="window.parent!==window||document.documentElement.setAttribute('data-theme',document.documentElement.dataset.theme==='dark'?'light':'dark')" aria-label="Switch light or dark theme">Theme</button>
+<button onclick="var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.setAttribute('data-theme',d?'light':'dark')" aria-label="Switch light or dark theme">Theme</button>
 </div></nav>
 
 <header>
